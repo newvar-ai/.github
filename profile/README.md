@@ -5,11 +5,12 @@
 
 Newvar (Beijing Newvar Technology Co., Ltd. / 北京新变元科技有限公司) builds collaborative infrastructure for durable, cross-session, multi-device AI agents.
 
-### Open-Source Foundation
+### Open-Source & Product Ecosystem
 
-- **[Morphz](https://github.com/morphz-ai/morphz)** — Apache-2.0 structured context runtime (core kernel written in Rust), with open specifications and reproducible benchmarks.
-- **Open-Source Site**: [morphz.ai](https://morphz.ai) ([English](https://morphz.ai/en))
-- **Specifications & Preprint**: [morphz.ai/standards](https://morphz.ai/standards) · [morphz.ai/paper](https://morphz.ai/paper)
+- **[Morphz (`morphz-ai/morphz`)](https://github.com/morphz-ai/morphz)** — Apache-2.0 structured context runtime (core kernel written in Rust), with open specifications and reproducible benchmarks.
+- **Open-Source Engine**: [morphz.dev](https://morphz.dev) ([English](https://morphz.dev/en)) · [Standards](https://morphz.dev/standards) · [Paper](https://morphz.dev/paper)
+- **Personal Agent App**: [morphz.ai](https://morphz.ai) ([English](https://morphz.ai/en)) — Personal AI agent product (Web App in closed beta; Mac Desktop coming soon)
+- **Developer Cloud**: [morphz.cloud](https://morphz.cloud) — Managed agent runtime hosting and cloud infrastructure
 
 ### Commercial Solutions
 
